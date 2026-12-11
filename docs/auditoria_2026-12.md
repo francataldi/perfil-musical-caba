@@ -33,11 +33,10 @@ flowchart LR
 
 ### Documentos desactualizados
 
-- Las instrucciones del proyecto en claude.ai dicen "Etapa actual: 0".
 - `ROADMAP.md` (última actualización 7 de agosto) dice "49 tests", pide verificar a mano el top 30 de venues y más abajo dice que ya está verificado, y todavía lista `playwright install chromium` como pendiente de la etapa 1.
 - `docs/01_fuentes.md` dice que BA Data tiene unos 200 eventos y que Alternativa Teatral es la fuente principal; hoy BA Data es la única fuente y tiene 5315 filas.
 - `docs/00_protocolo.md` habla de 48 barrios y de "2017–2019 más 2022"; los datos son 2018, 2019 y 2022, y solo 43 barrios tienen algún evento.
-- El `CLAUDE.md` del proyecto dice "no saltar la validación manual de la Etapa 4", pero el etiquetado es la etapa 3.
+- Tus notas locales del proyecto dicen "no saltar la validación manual de la Etapa 4", pero el etiquetado es la etapa 3.
 
 **Pregunta:** si un reclutador abre el repo hoy, ¿qué documento lee primero y qué etapa cree que estás haciendo?
 
